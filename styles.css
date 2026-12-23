@@ -2,20 +2,27 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+body {
+    display: flex;
+    justify-content: center;
 }
 .container {
     display: flex;
     flex-wrap: wrap;
-    width: 254px;
+    width: 240px;
+    outline:  10px solid #c0c0c0;
+    margin: 50px;
 }
 
-.container div {
-   border: 1px solid #000000;
-}
 .display-window {
     height: 80px;
     width: 100%;
-    
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 30px;
+    text-align: right;
+    align-content: center;
 }
 .clear-btns {
     width: 100%;
@@ -31,12 +38,19 @@
 .number-btns {
     height: 242px;
     width: 75%;
+    display: flex;
+    flex-wrap: wrap;
+
 }
 .operator-btns {
     height: 242px;
     width: 25%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
 }
 .btn {
     width: 60px;
-    aspect-ratio: 1;
+    height:  60px;
 }

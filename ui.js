@@ -19,7 +19,6 @@ buttons.forEach(button => button.addEventListener('click', () =>{
             shouldReset = false;}
     num+= btn;
     display.textContent+= btn;
-    console.log(typeof(btn));
 }
    
 
